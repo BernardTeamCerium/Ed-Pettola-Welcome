@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Meet Ed Pettola | Book an Introductory Conversation</title>
+  <meta name="description" content="Watch a short welcome from Edward Pettola, Retirement Income Planning Specialist in Feasterville, PA, and book an introductory conversation by phone, video or in person.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Meet Ed Pettola">
+  <meta property="og:description" content="Watch a short welcome from Ed, then book an introductory conversation about your retirement.">
+  <meta property="og:image" content="assets/images/video-poster.jpg">
+  <meta name="theme-color" content="#0a1429">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%230a1429'/%3E%3Ctext x='20' y='27' font-family='Georgia,serif' font-weight='700' font-size='18' text-anchor='middle' fill='%23d8a131'%3EEP%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Plus+Jakarta+Sans:wght@400..800&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="header">
+    <div class="container">
+      <a class="logo" href="https://edwardpettola.com/" aria-label="Edward Pettola, main website">
+        <span class="logo-mark" aria-hidden="true">EP</span>
+        <span><b>Edward Pettola</b><small>Retirement Income Planning Specialist</small></span>
+      </a>
+      <div class="header-actions">
+        <a class="phone" href="tel:+12152629379">215-262-9379</a>
+        <button class="btn btn-gold btn-small js-book" type="button">Book a conversation</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>Your retirement deserves a <em>real conversation</em></h1>
+          <p>When can you retire? How could your savings become income? Does your current plan still fit your goals? Press play to meet Ed Pettola, then book a time to talk it through.</p>
+          <div class="actions">
+            <button class="btn btn-gold btn-large js-book" type="button">Book an introductory conversation</button>
+            <a class="call" href="tel:+12152629379">or call <b>215-262-9379</b></a>
+          </div>
+        </div>
+
+        <div class="video-frame">
+          <div class="player" id="player">
+            <video id="welcomeVideo" preload="metadata" playsinline controls poster="assets/images/video-poster.jpg" aria-label="Welcome message from Ed Pettola">
+              <source src="assets/video/ed-pettola-welcome.mp4" type="video/mp4">
+              <track kind="captions" src="assets/video/captions.vtt" srclang="en" label="English">
+            </video>
+            <button class="play" id="playBtn" type="button" hidden>
+              <span class="play-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="34" height="34"><path d="M8 5.2v13.6L19 12z" fill="currentColor"/></svg></span>
+              <span class="play-label">Watch Ed’s welcome <small>25 seconds</small></span>
+            </button>
+            <div class="endcard" id="endcard" hidden>
+              <h2>Ready to talk with Ed?</h2>
+              <button class="btn btn-gold js-book" type="button">Book an introductory conversation</button>
+              <button class="replay" id="replayBtn" type="button">Watch again</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="facts" aria-label="About Ed at a glance">
+      <ul class="container">
+        <li><b>18+ years</b><span>helping clients plan</span></li>
+        <li><b>One-on-one</b><span>guidance tailored to you</span></li>
+        <li><b>Bucks County</b><span>office in Feasterville, PA</span></li>
+        <li><b>Your choice</b><span>phone, video or in person</span></li>
+      </ul>
+    </section>
+
+    <section class="steps">
+      <div class="container">
+        <h2>How it works</h2>
+        <ol>
+          <li><h3>Request a time</h3><p>Tell Ed how you’d like to meet and which part of the day suits you. It takes about a minute.</p></li>
+          <li><h3>Hear from Ed personally</h3><p>Ed will contact you within 24 to 48 business hours to confirm your appointment.</p></li>
+          <li><h3>Have your introductory conversation</h3><p>Ed will ask where you are in your retirement strategy, answer your questions and explain how he can help.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="topics">
+      <div class="container">
+        <h2>What’s on your mind?</h2>
+        <p class="lead">Pick the question closest to yours and start the conversation there.</p>
+        <div class="cards">
+          <button type="button" class="card js-book" data-focus="When can I retire?">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+            <strong>When can I retire?</strong>
+            <span>Explore your timing and what it could take to maintain the lifestyle you want.</span>
+            <i>Talk about this</i>
+          </button>
+          <button type="button" class="card js-book" data-focus="Turning savings into retirement income">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            <strong>How do I turn savings into income?</strong>
+            <span>Look at ways to turn your retirement funds into retirement income.</span>
+            <i>Talk about this</i>
+          </button>
+          <button type="button" class="card js-book" data-focus="Does my current plan still fit my goals?">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1"/><path d="m9 14 2 2 4-4"/></svg>
+            <strong>Does my plan still fit?</strong>
+            <span>Review whether the plan you have today still matches your goals.</span>
+            <i>Talk about this</i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="about">
+      <div class="container about-grid">
+        <div class="photo"><img src="assets/images/family_beach.jpg" width="1200" height="800" loading="lazy" alt="Ed Pettola with his wife and four children at the beach"></div>
+        <div>
+          <h2>Get to know Ed</h2>
+          <p>Originally from Bucks County, Ed is a family man at heart. He and his wife, Arisa, have four children and a cherished Golden Retriever. Away from the office you’ll find him at the beach, on the golf course or cheering on his Philly teams.</p>
+          <p>A graduate of Temple University’s Fox School of Business, he brings the same care to his work: listen first, communicate clearly and put each client’s needs first.</p>
+          <blockquote>“Preserving wealth isn’t about chasing the highest daily returns; it is about building a fort around the life you’ve spent decades creating.”</blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="final">
+      <div class="container">
+        <h2>Let’s start with a conversation</h2>
+        <p>Tell Ed when you’d like to talk, and he’ll be in touch to confirm.</p>
+        <button class="btn btn-gold btn-large js-book" type="button">Book an introductory conversation</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="foot-top">
+        <div>
+          <b class="foot-name">Edward Pettola</b>
+          <p>Independent Advisor of the Allied Elite Financial Network</p>
+          <img src="assets/images/allied-elite-logo.png" width="480" height="274" loading="lazy" alt="Allied Elite Financial">
+        </div>
+        <address>
+          <a href="tel:+12152629379">215-262-9379</a>
+          <a href="mailto:epettola@alliedelite.com">epettola@alliedelite.com</a>
+          <span>1051 Millcreek Drive<br>Feasterville, PA 19053</span>
+          <a href="https://edwardpettola.com/">edwardpettola.com</a>
+          <a href="https://www.linkedin.com/in/ed-pettola-8063972b/">LinkedIn</a>
+        </address>
+      </div>
+      <div class="disclosures">
+        <h2>Important disclosures</h2>
+        <p><b>Educational purpose only:</b> All information presented on this website, including any consultation, session, or communication with Edward Pettola, is for general educational and informational purposes only. Nothing on this site constitutes a recommendation, solicitation, or offer to buy or sell any insurance or financial product, or to engage in any specific investment or planning strategy.</p>
+        <p><b>Insurance &amp; annuity products:</b> Annuities are insurance contracts issued by insurance companies and are subject to fees, expenses, surrender charges, holding periods, and other limitations and restrictions. Product features, benefits, riders, guarantees, and availability vary by product, issuer, and state. All guarantees are based solely on the claims‑paying ability of the issuing insurance company and are not guaranteed by any bank, the FDIC, SIPC, or any government agency. Annuities are not deposits and may lose value depending on product type and circumstances.</p>
+        <p><b>Suitability:</b> Annuities and other retirement income strategies are not suitable for all individuals. Suitability depends on each person’s age, financial situation, time horizon, liquidity needs, risk tolerance, tax situation, and other factors. You should carefully consider product features, costs, and limitations before purchasing any insurance or annuity contract. Withdrawals prior to age 59½ may be subject to a 10% federal income tax penalty in addition to ordinary income tax.</p>
+        <p><b>No tax or legal advice:</b> Edward Pettola does not provide tax, legal, or accounting advice. You should consult your own qualified tax, legal, and accounting professionals before engaging in any transaction or implementing any strategy discussed on this site.</p>
+        <p><b>Licensed insurance professional:</b> Edward Pettola is a licensed insurance professional. Insurance and annuity products are offered only in states where Edward Pettola is properly licensed and appointed. This site is not an offer to sell or a solicitation to buy any product in any jurisdiction where such offer or solicitation would be unlawful.</p>
+        <p><b>Past performance &amp; forward-looking statements:</b> Past performance is not indicative of future results. Any hypothetical examples or illustrations are for educational purposes only and do not represent actual results. Forward‑looking statements involve assumptions and are not guarantees of future outcomes.</p>
+      </div>
+      <p class="copy">© 2026 Edward Pettola. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <div class="mobile-bar" id="mobileBar"><button class="btn btn-gold js-book" type="button">Book an introductory conversation</button></div>
+
+  <dialog id="bookDialog" aria-labelledby="bookTitle">
+    <button class="close" id="closeDialog" type="button" aria-label="Close booking form"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></button>
+    <div id="formView">
+      <h2 id="bookTitle">Book your introductory conversation</h2>
+      <p>Share a few details and Ed will contact you to confirm a time.</p>
+      <!-- Same FormSubmit inbox and field names as the form on edwardpettola.com -->
+      <form id="bookForm" action="https://formsubmit.co/bfrazier@retireaef.com" method="POST">
+        <input type="hidden" name="_cc" value="epettola@alliedelite.com">
+        <input type="hidden" name="_subject" value="New Introductory Conversation Request - Ed Pettola Welcome Page">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <input class="honey" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="row">
+          <label>First name<input id="firstName" name="First Name" autocomplete="given-name" required></label>
+          <label>Last name<input id="lastName" name="Last Name" autocomplete="family-name" required></label>
+        </div>
+        <div class="row">
+          <label>Email<input id="email" type="email" name="Email Address" autocomplete="email" required></label>
+          <label>Phone<input id="phone" type="tel" name="Phone Number" autocomplete="tel" required></label>
+        </div>
+        <div class="row">
+          <label>How would you like to meet?
+            <select id="format" name="Meeting Format" required>
+              <option value="">Choose one</option>
+              <option>Phone Consultation</option>
+              <option>Virtual Meeting (Zoom / Video)</option>
+              <option>In-Person (Feasterville, PA Office)</option>
+            </select></label>
+          <label>Best time of day
+            <select id="time" name="Preferred Time Window" required>
+              <option value="">Choose one</option>
+              <option>Morning (9:00 AM - 12:00 PM)</option>
+              <option>Afternoon (12:00 PM - 3:00 PM)</option>
+              <option>Late Afternoon (3:00 PM - 6:00 PM)</option>
+              <option>Flexible / Any Time</option>
+            </select></label>
+        </div>
+        <label>What would you like to talk about?
+          <select id="focus" name="Primary Discussion Focus">
+            <option>General Consultation / Intro Session</option>
+            <option>When can I retire?</option>
+            <option>Turning savings into retirement income</option>
+            <option>Asset Preservation Frameworks</option>
+            <option>Legacy &amp; Transition Guidance</option>
+            <option>Does my current plan still fit my goals?</option>
+          </select></label>
+        <label>Anything Ed should know? (optional)<textarea id="note" name="Additional Notes or Questions" rows="2"></textarea></label>
+        <p class="error" id="formError" role="alert" hidden>Your request didn’t go through. Please try again, or call Ed at <a href="tel:+12152629379">215-262-9379</a>.</p>
+        <button class="btn btn-gold btn-large" id="submitBtn" type="submit">Request my conversation</button>
+      </form>
+    </div>
+    <div id="successView" tabindex="-1" hidden>
+      <svg viewBox="0 0 24 24" width="64" height="64" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m8 12.5 2.7 2.7L16 9.5"/></svg>
+      <h2>Request received</h2>
+      <p>Thank you. Ed will contact you personally within 24 to 48 business hours to confirm your time.</p>
+      <button class="btn btn-outline" id="doneBtn" type="button">Close</button>
+    </div>
+  </dialog>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
