@@ -76,13 +76,12 @@
     submitBtn.disabled = true;
     submitBtn.textContent = 'Sending…';
     try {
-      const res = await fetch(form.action.replace('formsubmit.co/', 'formsubmit.co/ajax/'), {
+      const res = await fetch('/', {
         method: 'POST',
-        headers: { Accept: 'application/json' },
-        body: new FormData(form),
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams(new FormData(form)).toString(),
       });
-      const data = await res.json();
-      if (!res.ok || String(data.success) !== 'true') throw new Error(data.message || res.status);
+      if (!res.ok) throw new Error(`Netlify Forms returned ${res.status}`);
       form.reset();
       $('formView').hidden = true;
       $('successView').hidden = false;

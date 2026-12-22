@@ -172,31 +172,29 @@
     <div id="formView">
       <h2 id="bookTitle">Book Your Introductory Conversation</h2>
       <p>Share a few details and Ed will contact you to confirm a time.</p>
-      <!-- Same FormSubmit inbox and field names as the form on edwardpettola.com -->
-      <form id="bookForm" action="https://formsubmit.co/bfrazier@retireaef.com" method="POST">
-        <input type="hidden" name="_cc" value="epettola@alliedelite.com">
-        <input type="hidden" name="_subject" value="New Introductory Conversation Request - Ed Pettola Welcome Page">
-        <input type="hidden" name="_template" value="table">
-        <input type="hidden" name="_captcha" value="false">
-        <input class="honey" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <!-- Netlify Forms: Netlify finds this form when it deploys. Recipients are set in the Netlify dashboard. -->
+      <form id="bookForm" name="introductory-conversation" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="introductory-conversation">
+        <input type="hidden" name="subject" value="New Introductory Conversation Request - Ed Pettola Welcome Page">
+        <input class="honey" type="text" name="bot-field" tabindex="-1" autocomplete="off" aria-hidden="true">
         <div class="row">
-          <label>First name<input id="firstName" name="First Name" autocomplete="given-name" required></label>
-          <label>Last name<input id="lastName" name="Last Name" autocomplete="family-name" required></label>
+          <label>First name<input id="firstName" name="first-name" autocomplete="given-name" required></label>
+          <label>Last name<input id="lastName" name="last-name" autocomplete="family-name" required></label>
         </div>
         <div class="row">
-          <label>Email<input id="email" type="email" name="Email Address" autocomplete="email" required></label>
-          <label>Phone<input id="phone" type="tel" name="Phone Number" autocomplete="tel" required></label>
+          <label>Email<input id="email" type="email" name="email" autocomplete="email" required></label>
+          <label>Phone<input id="phone" type="tel" name="phone" autocomplete="tel" required></label>
         </div>
         <div class="row">
           <label>How would you like to meet?
-            <select id="format" name="Meeting Format" required>
+            <select id="format" name="meeting-format" required>
               <option value="">Choose one</option>
               <option>Phone Consultation</option>
               <option>Virtual Meeting (Zoom / Video)</option>
               <option>In-Person (Feasterville, PA Office)</option>
             </select></label>
           <label>Best time of day
-            <select id="time" name="Preferred Time Window" required>
+            <select id="time" name="preferred-time" required>
               <option value="">Choose one</option>
               <option>Morning (9:00 AM - 12:00 PM)</option>
               <option>Afternoon (12:00 PM - 3:00 PM)</option>
@@ -205,7 +203,7 @@
             </select></label>
         </div>
         <label>What would you like to talk about?
-          <select id="focus" name="Primary Discussion Focus">
+          <select id="focus" name="topic">
             <option>General Consultation / Intro Session</option>
             <option>When can I retire?</option>
             <option>Turning savings into retirement income</option>
@@ -213,7 +211,7 @@
             <option>Legacy &amp; Transition Guidance</option>
             <option>Does my current plan still fit my goals?</option>
           </select></label>
-        <label>Anything Ed should know? (optional)<textarea id="note" name="Additional Notes or Questions" rows="2"></textarea></label>
+        <label>Anything Ed should know? (optional)<textarea id="note" name="notes" rows="2"></textarea></label>
         <p class="error" id="formError" role="alert" hidden>Your request didn’t go through. Please try again, or call Ed at <a href="tel:+12152629379">215-262-9379</a>.</p>
         <button class="btn btn-gold btn-large" id="submitBtn" type="submit">Request My Conversation</button>
       </form>
