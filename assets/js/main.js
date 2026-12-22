@@ -1,28 +1,48 @@
 (() => {
   const $ = (id) => document.getElementById(id);
 
-  // --- Welcome video: branded play button, booking prompt when it ends ---
+  // --- Welcome video ---
+  // Browsers only allow autoplay without sound, so it starts muted with captions
+  // and a "Play With Sound" button that restarts it from the beginning.
   const video = $('welcomeVideo');
   const playBtn = $('playBtn');
+  const soundBtn = $('soundBtn');
   const endcard = $('endcard');
+  const captions = video.textTracks[0];
 
   video.controls = false;
   playBtn.hidden = false;
 
-  const play = () => {
-    playBtn.hidden = true;
-    endcard.hidden = true;
+  const playWithSound = () => {
+    video.muted = false;
+    captions.mode = 'hidden';
+    video.currentTime = 0;
+    playBtn.hidden = soundBtn.hidden = endcard.hidden = true;
     video.controls = true;
     video.play().catch(() => {}); // native controls remain if playback is refused
+    video.focus();
   };
-  playBtn.addEventListener('click', () => { play(); video.focus(); });
-  $('replayBtn').addEventListener('click', () => { video.currentTime = 0; play(); video.focus(); });
+  [playBtn, soundBtn, $('replayBtn')].forEach((btn) => btn.addEventListener('click', playWithSound));
+
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    video.muted = true;
+    video.play().then(() => {
+      if (!video.muted) return; // visitor already pressed play
+      captions.mode = 'showing';
+      playBtn.hidden = true;
+      soundBtn.hidden = false;
+      video.controls = true;
+    }).catch(() => {}); // autoplay refused (e.g. low power mode): the play button stays
+  }
+
+  video.addEventListener('volumechange', () => { if (!video.muted) soundBtn.hidden = true; });
   video.addEventListener('play', () => { endcard.hidden = true; });
   video.addEventListener('ended', () => {
     const exit = document.exitFullscreen || document.webkitExitFullscreen;
     if (document.fullscreenElement || document.webkitFullscreenElement) exit.call(document);
     if (video.webkitDisplayingFullscreen) video.webkitExitFullscreen(); // iPhone
     video.controls = false;
+    soundBtn.hidden = true;
     endcard.hidden = false;
   });
 
