@@ -1,0 +1,4 @@
+# Social sites need a full web address for the share image.
+# $URL is the site's main address, supplied by Netlify (it follows a custom domain).
+[build]
+  command = "sed -i \"s|content=\\\"/assets/|content=\\\"$URL/assets/|g\" index.html"
